@@ -7,6 +7,7 @@ const MIGRATIONS_DIR = join(import.meta.dir, "../../drizzle");
 
 const db = new Database(DB_PATH);
 db.run("PRAGMA journal_mode = WAL");
+db.run("PRAGMA foreign_keys = ON");
 
 // Create migrations tracking table
 db.run(`
