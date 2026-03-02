@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1772444100628,
+      "tag": "0000_brief_salo",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1772444917471,
+      "tag": "0001_dark_stryfe",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1772445022403,
+      "tag": "0002_lethal_spacker_dave",
+      "breakpoints": true
+    }
+  ]
+}

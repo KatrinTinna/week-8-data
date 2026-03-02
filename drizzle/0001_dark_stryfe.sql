@@ -1,0 +1,1 @@
+ALTER TABLE `posts` ADD `author` text DEFAULT 'Anonymous' NOT NULL;
